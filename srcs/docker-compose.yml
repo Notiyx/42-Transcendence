@@ -1,0 +1,32 @@
+services:
+  frontend:
+    container_name: frontend_container
+    image: frontend
+    env_file:
+      - '.env'
+    build:
+      context: ./frontend/
+      dockerfile: ./Dockerfile
+    networks:
+      - transcendence
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+  backend:
+    container_name: backend_container
+    image: backend
+    env_file:
+      - '.env'
+    build:
+      context: ./backend/
+      dockerfile: ./Dockerfile
+    networks:
+      - transcendence
+    ports:
+      - "8000:8000"
+
+networks:
+  transcendence:
+    name: transcendence

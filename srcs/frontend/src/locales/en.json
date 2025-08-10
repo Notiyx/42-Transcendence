@@ -1,0 +1,283 @@
+{
+  "hello": "Hello",
+  "lang": {
+    "label": "Language",
+    "en": "English",
+    "fr": "French",
+    "zh": "Chinese"
+  },
+  "menu": {
+    "label": "Menu",
+    "home": "Home",
+    "settings": "Settings",
+    "about": "About our team",
+    "play": {
+      "label": "Game",
+      "ai": "Against AI",
+      "multi": "Multiplayer",
+      "tournament": "Tournament"
+    },
+    "profile": "My Profile"
+  },
+  "profile": {
+    "username": "Username",
+    "firstname": "First name",
+    "lastname": "Last name",
+    "phone": "Phone number",
+    "email": "Email Address",
+    "password": "Password",
+    "passwordConfirm": "Confirm your password",
+    "passwordOld": "Old Password",
+    "passwordNew": "New Password",
+    "picture": "Profile Picture",
+    "information": "Personal Information",
+    "history": "History",
+    "friends": "Friend List",
+    "general": "General",
+    "security": "Security",
+	"online": "Online",
+	"absent": "Absent",
+	"disconnected": "Disconnected"
+  },
+  "action": {
+    "share": "Share",
+    "edit": "Edit",
+    "modify": "Modify your information",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "close": "Close",
+    "login": "Log In",
+    "logout": "Log Out",
+    "signup": "Sign Up",
+    "submit": "Submit",
+    "refresh": "Refresh",
+    "chat": "Chat",
+    "search": "Search",
+    "type": "Type a message",
+    "send": "Send",
+    "update": "Save",
+    "add": "Add Friend",
+    "accept": "Accept",
+    "block": "Block",
+    "unblock": "Unblock",
+    "delete": "Delete",
+    "deleteAccount": "Delete Account",
+    "google": "Continue with Google",
+    "back": "Back to Home",
+    "viewProfile": "View",
+    "invite": "Invite",
+    "loading": "Loading...",
+	"show": "Show Match History"
+  },
+  "request": {
+    "friend": "Friends",
+    "send": "Sent Requests",
+    "receive": "Received Requests",
+    "dm": "Direct Message",
+    "general": "General",
+    "id": "Friend Username",
+    "accepted": "Friend Request accepted",
+    "cancelled": "Friend Request cancelled",
+    "sent": "Friend Request sent"
+  },
+  "message": {
+    "you": "You",
+    "transcendence": "Welcome to Transcendence",
+    "win": "Win",
+    "lose": "Lose",
+    "bye": "Bye!",
+    "sorry": "Sorry, my dog ate the page...",
+    "emptyField": "Please fill out this field",
+    "badEmail": "Please enter a valid email address",
+    "noAccount": "Don't have an account? ",
+    "haveAccount": "Already have an account? ",
+    "deleteAccount": "This action is irreversible, are you sure?",
+    "differentPassword": "Your passwords are different.",
+    "invite": "sent an invitation",
+    "addFriend": "Add to your Friend List",
+    "deleteFriend": "Delete from your Friend List",
+    "acceptFriend": "Accept Friend",
+    "acceptMP": "Accept Multiplayer invitation",
+    "acceptTournament": "Accept Tournament invitation",
+    "invalidLogin": "Username/Password incorrect.",
+    "loginAlreadyUsed": "Username/Email Address already used.",
+    "updated": "Your information has been updated.",
+    "newAccount": "New Account created",
+    "friendDeleted": "Friend has been deleted",
+    "contentBlocked": "Message blocked",
+    "loginSuccess": "Login successful",
+    "loginCancelled": "Login cancelled",
+    "privateMessage": "Private message to",
+    "friendAction": "Friend action",
+    "write": "Write your message...",
+    "inviteSent": "Invitation sent",
+    "inviteReceived": "You have an invitation",
+    "accountDeleted": "Account deleted",
+    "accountCreatedSuccessfully": "Account created successfully!",
+    "twoFactorEnabled": "2FA enabled successfully!",
+	"announceTournament": "Next tournament participants are:",
+	"and": "and"
+  },
+  "error": {
+    "getUser": "Unable to get player information",
+    "tooLarge": "File too large",
+    "getFriend": "Unable to get friend list",
+    "addFriend": "Unable to add friend",
+    "deleteFriend": "Unable to delete friend",
+    "deleteUser": "Unable to delete user",
+    "password": "Passwords are different",
+    "update": "Unable to update data",
+    "signup": "Unable to sign up",
+    "status": "Unable to change friend status",
+    "getRequest": "Unable to get server request",
+    "sendRequest": "Unable to send request",
+    "deleteRequest": "Unable to delete request",
+    "ownInvite": "Unable to accept own invitation",
+    "usedLogin": "Username/Email address already used",
+    "invalidCode": "Invalid verification code",
+    "acceptFriend": "Unable to accept friend request",
+    "invite": "Unable to send invitation",
+    "loadMatchHistory": "Error loading match history",
+    "loadUserData": "Error loading user data",
+    "joinGame": "Unable to join game",
+    "invalidCharacter": "Invalid characters in username",
+    "tournamentCreation": "Error creating tournament",
+    "googleNotAvailable": "Google login not available",
+    "googleLoginError": "Google login error",
+    "createAccount": "Failed to create account",
+    "getUserData": "Failed to get user data",
+    "gameHistory": "Failed to get match data",
+    "sameGame": "Already in the game",
+    "alreadyIngame": "Already in the game",
+	"userNotfound": "User not found"
+  },
+  "settings": {
+    "2fa": "Two-factor authentification",
+    "2faEnabled": "Two-factor authentication enabled successfully"
+  },
+  "status": {
+    "online": "Online",
+    "offline": "Offline",
+    "away": "Away"
+  },
+  "modal": {
+    "qr": {
+      "title": "Your QR Code",
+      "subtitle": "Scan this QR code to add your secret key to your authenticator app"
+    },
+    "google": {
+      "welcome": "Welcome to Transcendence!",
+      "chooseUsername": "Please choose a username for your account",
+      "createAccount": "Create Account",
+      "usernamePlaceholder": "Enter your username",
+      "usernameError": "Username must be at least 3 characters"
+    },
+    "settings": {
+      "title": "Settings",
+      "enable_2fa": "Enable Two-factor Authentication",
+      "edit_picture": "Edit Profile Picture",
+      "change_password": "Change Password"
+    },
+    "password": {
+      "title": "Change Password",
+      "current": "Current Password",
+      "new": "New Password",
+      "confirm": "Confirm New Password"
+    },
+    "picture": {
+      "title": "Change Profile Picture",
+      "upload": "Upload New Picture",
+      "current": "Current Picture"
+    },
+    "twofa": {
+      "title": "Two-Factor Authentication",
+      "description": "Enter the 6-digit code from your authenticator app",
+      "verify": "Verify Code"
+    }
+  },
+  "matches": {
+    "title": "Match History",
+    "recent": "Recent Matches",
+    "win": "Win",
+    "loss": "Loss",
+    "vs": "vs",
+    "date": "Date",
+    "result": "Result",
+    "view_all": "View All",
+    "full_history": "Full match history would open here",
+    "no_matches": "No matches played yet",
+    "loading": "Loading matches...",
+    "no_recent": "No recent matches",
+    "summary": "Summary",
+    "wins": "Wins",
+    "losses": "Losses"
+  },
+  "language": {
+    "french": "French",
+    "english": "English",
+    "chinese": "Chinese"
+  },
+  "chat": {
+    "live": "Live Chat",
+    "welcome": "Welcome to the chat!",
+    "hello": "Hello everyone!",
+    "noMessages": "No messages yet",
+    "privatePlaceholder": "Type a message..."
+  },
+  "friends": {
+    "title": "Friends",
+    "online": "Online",
+    "offline": "Offline",
+    "away": "Away",
+    "remove": "Remove Friend",
+    "search": "Search friends...",
+    "loading": "Loading friends...",
+    "noFriends": "No friends online",
+    "errors": {
+      "usernameRequired": "Username required",
+      "userNotFound": "User not found"
+    }
+  },
+  "stats": {
+    "title": "Statistics",
+    "wins": "Wins",
+    "losses": "Losses",
+    "winRate": "Win Rate",
+    "rank": "Rank",
+    "winTournament": "Win tournament",
+    "gamesPlayed": "Games played",
+    "score": "Score"
+  },
+  "game": {
+    "launcher": "Game Launcher",
+    "find_match": "Find Match",
+    "local": "PvP Local",
+    "remote": "PvP Remote",
+    "tournament": "Tournament"
+  },
+  "placeholder": {
+    "username": "Username",
+    "password": "Password",
+    "email": "Email Address",
+    "confirmPassword": "Confirm Password",
+    "profilePictureUrl": "Profile Picture URL"
+  },
+  "register": {
+    "title": "REGISTER",
+    "alreadyAccount": "Already have an account? Login"
+  },
+  "tournament": {
+    "create_title": "Create Tournament",
+    "select_players": "Select number of players",
+    "4_players": "4 Players",
+    "8_players": "8 Players",
+    "enter_nicknames": "Enter Player Nicknames",
+    "player": "Player",
+    "confirm": "Confirm Tournament",
+    "back": "< Back",
+    "select_participants": "Select the number of participants",
+    "all_nicknames_required": "All nicknames must be filled",
+    "created_successfully": "Tournament created successfully!",
+    "duplicate_nicknames": "Nicknames must be unique"
+  }
+}

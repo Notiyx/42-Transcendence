@@ -1,0 +1,59 @@
+{
+	"custom": {},
+	"goodVSevil": {
+		"terrain": "white",
+		"terrainHighlight": "white",
+		"ball": "orange",
+		"player1": "green",
+		"player2": "red"
+	},
+	"retro": {
+		"terrain": "white",
+		"terrainHighlight": "white",
+		"ball": "white",
+		"player1": "white",
+		"player2": "white"
+	},
+	"tron": {
+		"terrain": "blue",
+		"terrainHighlight": "white",
+		"ball": "white",
+		"player1": "teal",
+		"player2": "orange"
+	},
+	"bloodDragon": {
+		"terrain": "magenta",
+		"terrainHighlight": "orange",
+		"ball": "orange",
+		"player1": "orange",
+		"player2": "blue"
+	},
+	"pingPong": {
+		"terrain": "green",
+		"terrainHighlight": "white",
+		"ball": "white",
+		"player1": "white",
+		"player2": "white"
+	},
+	"deep": {
+		"terrain": "teal",
+		"terrainHighlight": "teal",
+		"ball": "teal",
+		"player1": "black",
+		"player2": "black"
+	},
+	"hellfire": {
+		"terrain": "red",
+		"terrainHighlight": "yellow",
+		"ball": "orange",
+		"player1": "red",
+		"player2": "red"
+	},
+	"mess": {
+		"terrain": "random",
+		"terrainHighlight": "random",
+		"ball": "random",
+		"player1": "random",
+		"player2": "random"
+	}
+}

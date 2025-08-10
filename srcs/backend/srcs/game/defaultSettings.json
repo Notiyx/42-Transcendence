@@ -1,0 +1,32 @@
+{
+	"paddle": {
+		"maxSpeed": 60,
+		"acceleration": 7,
+		"ballAcceleration": 0.5,
+		"damping": 5,
+		"restitution": 0.3,
+		"size": 6
+	},
+	"ball": {
+		"startSpeed": 50,
+		"speedIncrement": 5,
+		"size": 2
+	},
+	"terrain": {
+		"width": 50,
+		"length": 100
+	},
+	"rules": {
+		"scoreToWin": 10
+	},
+	"dev": {
+		"ball": {
+			"maxReboundAngle": 30,
+			"startMaxAngle": 30
+		},
+		"paddle": {
+			"distanceFromGoal": 5
+		},
+		"startDelay": 0.5
+	}
+}

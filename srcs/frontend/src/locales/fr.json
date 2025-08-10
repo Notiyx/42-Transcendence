@@ -1,0 +1,282 @@
+{
+  "hello": "Bonjour",
+  "lang": {
+    "label": "Langue",
+    "en": "Anglais",
+    "fr": "Français",
+    "zh": "Chinois"
+  },
+  "menu": {
+    "label": "Menu",
+    "home": "Accueil",
+    "settings": "Paramètres",
+    "about": "À propos de notre équipe",
+    "play": {
+      "label": "Jeu",
+      "ai": "Contre l'IA",
+      "multi": "Multijoueur",
+      "tournament": "Tournoi"
+    },
+    "profile": "Mon Profil"
+  },
+  "profile": {
+    "username": "Nom d'utilisateur",
+    "firstname": "Prénom",
+    "lastname": "Nom de famille",
+    "phone": "Numéro de téléphone",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "passwordConfirm": "Confirmez votre mot de passe",
+    "passwordOld": "Ancien mot de passe",
+    "picture": "Photo de profil",
+    "information": "Informations personnelles",
+    "history": "Historique",
+    "friends": "Liste d'amis",
+    "general": "Général",
+    "security": "Sécurité",
+	"online": "En ligne",
+	"absent": "Absent",
+	"disconnected": "Disconnecté"
+  },
+  "action": {
+    "share": "Partager",
+    "edit": "Modifier",
+    "modify": "Modifier vos informations",
+    "confirm": "Confirmer",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "login": "Se connecter",
+    "logout": "Se déconnecter",
+    "signup": "S'inscrire",
+    "submit": "Envoyer",
+    "refresh": "Actualiser",
+    "chat": "Chat",
+    "search": "Rechercher",
+    "type": "Tapez un message",
+    "send": "Envoyer",
+    "update": "Sauvegarder",
+    "add": "Ajouter un ami",
+    "accept": "Accepter",
+    "block": "Bloquer",
+    "unblock": "Débloquer",
+    "delete": "Supprimer",
+    "deleteAccount": "Supprimer le compte",
+    "google": "Continuer avec Google",
+    "back": "Retour à l'accueil",
+    "viewProfile": "Aperçu",
+    "invite": "Inviter",
+    "loading": "Chargement...",
+	"show": "Afficher l'historique des matchs",
+	"userNotFound": "Utilisateur introuvable"
+  },
+  "request": {
+    "friend": "Amis",
+    "send": "Demandes envoyées",
+    "receive": "Demandes reçues",
+    "dm": "Message privé",
+    "general": "Général",
+    "id": "Nom de votre ami",
+    "accepted": "Demande d'ami acceptée",
+    "cancelled": "Demande d'ami annulée",
+    "sent": "Demande d'ami envoyée"
+  },
+  "message": {
+    "you": "Vous",
+    "transcendence": "Damnnn transcendence",
+    "win": "Victoire",
+    "lose": "Défaite",
+    "bye": "Au revoir !",
+    "sorry": "Désolé, mon chien a mangé la page...",
+    "emptyField": "Veuillez remplir ce champ",
+    "badEmail": "Veuillez saisir une adresse e-mail valide",
+    "noAccount": "Vous n'avez pas de compte ? ",
+    "haveAccount": "Vous avez déjà un compte ? ",
+    "deleteAccount": "Cette action est irréversible, êtes-vous sûr ?",
+    "differentPassword": "Vos mots de passe sont différents.",
+    "invite": "a envoyé une invitation",
+    "addFriend": "Ajouter à votre liste d'amis",
+    "deleteFriend": "Supprimer de votre liste d'amis",
+    "acceptFriend": "Accepter l'ami",
+    "acceptMP": "Accepter l'invitation multijoueur",
+    "acceptTournament": "Accepter l'invitation au tournoi",
+    "invalidLogin": "Nom d'utilisateur/Mot de passe incorrect.",
+    "loginAlreadyUsed": "Nom d'utilisateur/Adresse e-mail déjà utilisé.",
+    "updated": "Vos informations ont été mises à jour.",
+    "newAccount": "Nouveau compte créé",
+    "friendDeleted": "L'ami a été supprimé",
+    "contentBlocked": "Contenu bloqué",
+    "loginSuccess": "Connexion réussie",
+    "loginCancelled": "Connexion annulée",
+    "privateMessage": "Message privé à",
+    "friendAction": "Action d'ami",
+    "write": "Ecrivez votre message",
+    "inviteSent": "Invitation envoyée",
+    "inviteReceived": "Vous avez reçu une invitation",
+    "accountDeleted": "Compte supprimé",
+    "accountCreatedSuccessfully": "Compte créé avec succès !",
+    "twoFactorEnabled": "Authentification à deux facteurs activée avec succès !",
+	"announceTournament": "Les participants du prochain tournoi sont :",
+	"and": "et"
+  },
+  "error": {
+    "getUser": "Impossible d'obtenir les informations du joueur",
+    "tooLarge": "Fichier trop volumineux",
+    "getFriend": "Impossible d'obtenir la liste d'amis",
+    "addFriend": "Impossible d'ajouter un ami",
+    "deleteFriend": "Impossible de supprimer un ami",
+    "deleteUser": "Impossible de supprimer l'utilisateur",
+    "password": "Les mots de passe sont différents",
+    "update": "Impossible de mettre à jour les données",
+    "signup": "Impossible de s'inscrire",
+    "status": "Impossible de modifier le statut d'ami",
+    "getRequest": "Impossible d'obtenir la demande du serveur",
+    "sendRequest": "Impossible d'envoyer la demande",
+    "deleteRequest": "Impossible de supprimer la demande",
+    "ownInvite": "Impossible d'accepter sa propre invitation",
+    "usedLogin": "Nom d'utilisateur/Adresse e-mail déjà utilisé",
+    "invalidCode": "Code de vérification invalide",
+    "acceptFriend": "Impossible d'accepter la demande d'ami",
+    "invite": "Impossible d'envoyer l'invitation",
+    "loadMatchHistory": "Erreur lors du chargement de l'historique des matchs",
+    "loadUserData": "Erreur lors du chargement des données utilisateur",
+    "joinGame": "Impossible de rejoindre la partie",
+    "invalidCharacter": "Caractères invalides dans le nom d'utilisateur",
+    "tournamentCreation": "Erreur lors de la création du tournoi",
+    "googleNotAvailable": "Connexion Google non disponible",
+    "googleLoginError": "Erreur de connexion Google",
+    "createAccount": "Impossible de créer le compte",
+    "getUserData": "Impossible d'obtenir les données utilisateur",
+    "gameHistory": "Impossible d'obtenir les données des matches",
+    "sameGame": "Vous êtes déjà dans la partie",
+    "alreadyIngame": "Vous êtes dans une partie"
+  },
+  "settings": {
+    "2fa": "Authentification à deux facteurs",
+    "2faEnabled": "Authentification à deux facteurs activée avec succès"
+  },
+  "status": {
+    "online": "En ligne",
+    "offline": "Hors ligne",
+    "away": "Absent"
+  },
+  "modal": {
+    "qr": {
+      "title": "Votre code QR",
+      "subtitle": "Scannez ce code QR pour ajouter votre clé secrète à votre application d'authentification"
+    },
+    "google": {
+      "welcome": "Bienvenue sur Transcendence !",
+      "chooseUsername": "Veuillez choisir un nom d'utilisateur pour votre compte",
+      "createAccount": "Créer le compte",
+      "usernamePlaceholder": "Entrez votre nom d'utilisateur",
+      "usernameError": "Le nom d'utilisateur doit contenir au moins 3 caractères"
+    },
+    "settings": {
+      "title": "Paramètres",
+      "enable_2fa": "Activer l'authentification à deux facteurs",
+      "edit_picture": "Modifier la photo de profil",
+      "change_password": "Changer le mot de passe"
+    },
+    "password": {
+      "title": "Changer le mot de passe",
+      "current": "Mot de passe actuel",
+      "new": "Nouveau mot de passe",
+      "confirm": "Confirmer le nouveau mot de passe"
+    },
+    "picture": {
+      "title": "Changer la photo de profil",
+      "upload": "Télécharger une nouvelle photo",
+      "current": "Photo actuelle"
+    },
+    "twofa": {
+      "title": "Authentification à deux facteurs",
+      "description": "Entrez le code à 6 chiffres de votre application d'authentification",
+      "verify": "Vérifier le code"
+    }
+  },
+  "matches": {
+    "title": "Historique des matchs",
+    "recent": "Matchs récents",
+    "win": "Victoire",
+    "loss": "Défaite",
+    "vs": "vs",
+    "date": "Date",
+    "result": "Résultat",
+    "view_all": "Voir tout",
+    "full_history": "L'historique complet des matchs s'ouvrirait ici",
+    "no_matches": "Aucun match joué pour le moment",
+    "loading": "Chargement des matchs...",
+    "no_recent": "Aucun match récent",
+    "summary": "Résumé",
+    "wins": "Victoires",
+    "losses": "Défaites"
+  },
+  "language": {
+    "french": "Français",
+    "english": "Anglais",
+    "chinese": "Chinois"
+  },
+  "chat": {
+    "live": "Chat en Direct",
+    "welcome": "Bienvenue dans le chat !",
+    "hello": "Salut tout le monde !",
+    "noMessages": "Aucun message pour le moment",
+    "privatePlaceholder": "Tapez un message..."
+  },
+  "friends": {
+    "title": "Amis",
+    "online": "En ligne",
+    "offline": "Hors ligne",
+    "away": "Absent",
+    "remove": "Supprimer l'ami",
+    "search": "Rechercher des amis...",
+    "loading": "Chargement des amis...",
+    "noFriends": "Aucun ami en ligne",
+    "errors": {
+      "usernameRequired": "Nom d'utilisateur requis",
+      "userNotFound": "Utilisateur introuvable"
+    }
+  },
+  "stats": {
+    "title": "Statistiques",
+    "wins": "Victoires",
+    "losses": "Défaites",
+    "winRate": "Taux de victoire",
+    "rank": "Rang",
+    "winTournament": "Tournois gagnés",
+    "gamesPlayed": "Partis joués",
+    "score": "Score"
+  },
+  "game": {
+    "launcher": "Lanceur de Jeu",
+    "find_match": "Trouver une partie",
+    "vs_ai": "VS IA",
+    "local_1v1": "1v1 Local",
+    "tournament": "Tournois"
+  },
+  "placeholder": {
+    "username": "Nom d'utilisateur",
+    "password": "Mot de passe",
+    "email": "Adresse e-mail",
+    "confirmPassword": "Confirmer le mot de passe",
+    "profilePictureUrl": "URL de la photo de profil"
+  },
+  "register": {
+    "title": "INSCRIPTION",
+    "alreadyAccount": "Vous avez déjà un compte ? Se connecter"
+  },
+  "tournament": {
+    "create_title": "Créer un Tournoi",
+    "select_players": "Sélectionner le nombre de joueurs",
+    "4_players": "4 Joueurs",
+    "8_players": "8 Joueurs",
+    "enter_nicknames": "Entrer les Pseudonymes",
+    "player": "Joueur",
+    "confirm": "Confirmer le Tournoi",
+    "back": "< Retour",
+    "select_participants": "Sélectionnez le nombre de participants",
+    "all_nicknames_required": "Tous les pseudonymes doivent être remplis",
+    "created_successfully": "Tournoi créé avec succès !",
+    "duplicate_nicknames": "Les pseudonymes doivent être uniques"
+  }
+}

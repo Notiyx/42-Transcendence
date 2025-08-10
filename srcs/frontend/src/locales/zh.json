@@ -1,0 +1,283 @@
+{
+  "hello": "你好",
+  "lang": {
+    "label": "语言",
+    "en": "英语",
+    "fr": "法语",
+    "zh": "中文"
+  },
+  "menu": {
+    "label": "菜单",
+    "home": "首页",
+    "settings": "设置",
+    "about": "关于我们团队",
+    "play": {
+      "label": "游戏",
+      "ai": "对战AI",
+      "multi": "多人游戏",
+      "tournament": "锦标赛"
+    },
+    "profile": "我的资料"
+  },
+  "profile": {
+    "username": "用户名",
+    "firstname": "名字",
+    "lastname": "姓氏",
+    "phone": "电话号码",
+    "email": "电子邮件地址",
+    "password": "密码",
+    "passwordConfirm": "确认密码",
+    "passwordOld": "旧密码",
+    "picture": "头像",
+    "information": "个人信息",
+    "history": "历史记录",
+    "friends": "好友列表",
+    "general": "常规",
+    "security": "安全",
+	"online": "在线",
+	"absent": "不在",
+	"disconnected": "下线"
+  },
+  "action": {
+    "share": "分享",
+    "edit": "编辑",
+    "modify": "修改您的信息",
+    "confirm": "确认",
+    "cancel": "取消",
+    "close": "关闭",
+    "login": "登录",
+    "logout": "登出",
+    "signup": "注册",
+    "submit": "提交",
+    "refresh": "刷新",
+    "chat": "聊天",
+    "search": "搜索",
+    "type": "输入消息",
+    "send": "发",
+    "update": "保存",
+    "add": "添加好友",
+    "accept": "接受",
+    "block": "屏蔽",
+    "unblock": "取消屏蔽",
+    "delete": "删除",
+    "deleteAccount": "删除账户",
+    "google": "使用Google继续",
+    "back": "返回首页",
+    "viewProfile": "查看",
+    "invite": "邀请",
+    "loading": "加载中...",
+	"show": "现实游戏记录"
+  },
+  "request": {
+    "friend": "好友",
+    "send": "已发送请求",
+    "receive": "已接收请求",
+    "dm": "私信",
+    "general": "常规",
+    "id": "好友名",
+    "accepted": "好友请求已接受",
+    "cancelled": "好友请求已取消",
+    "sent": "好友请求已发送"
+  },
+  "message": {
+    "you": "你",
+    "transcendence": "欢迎来到Transcendence ！",
+    "win": "胜利",
+    "lose": "失败",
+    "bye": "再见！",
+    "sorry": "抱歉，我的狗吃了这个页面...",
+    "emptyField": "请填写此字段",
+    "badEmail": "请输入有效的电子邮件地址",
+    "noAccount": "还没有账户？",
+    "haveAccount": "已有账户？",
+    "deleteAccount": "此操作不可逆，您确定吗？",
+    "differentPassword": "您的密码不匹配。",
+    "invite": "发送了邀请",
+    "addFriend": "添加到您的好友列表",
+    "deleteFriend": "从您的好友列表中删除",
+    "acceptFriend": "接受好友",
+    "acceptMP": "接受多人游戏邀请",
+    "acceptTournament": "接受锦标赛邀请",
+    "invalidLogin": "用户名/密码不正确。",
+    "loginAlreadyUsed": "用户名/电子邮件地址已被使用。",
+    "updated": "您的信息已更新。",
+    "newAccount": "新账户已创建",
+    "friendDeleted": "好友已删除",
+    "contentBlocked": "内容已屏蔽",
+    "loginSuccess": "登录成功",
+    "loginCancelled": "登录已取消",
+    "privateMessage": "私信给",
+    "friendAction": "好友操作",
+    "write": "你的留言",
+    "inviteSent": "已发邀请",
+    "inviteReceived": "你有一个邀请",
+    "accountDeleted": "账户已被取消",
+    "accountCreatedSuccessfully": "账户创建成功！",
+    "twoFactorEnabled": "双因素验证成功启用！",
+	"announceTournament": "下一场的比赛:",
+	"and": "和"
+  },
+  "error": {
+    "getUser": "无法获取账户质料",
+    "tooLarge": "文件过大",
+    "getFriend": "无法获取好友列表",
+    "addFriend": "无法添加好友",
+    "deleteFriend": "无法删除好友",
+    "deleteUser": "无法删除用户",
+    "password": "密码不匹配",
+    "update": "无法更新数据",
+    "signup": "无法注册",
+    "status": "无法修改好友状态",
+    "getRequest": "无法从服务器获取请求",
+    "sendRequest": "无法发送请求",
+    "deleteRequest": "无法删除请求",
+    "ownInvite": "无法接受自己的邀请",
+    "usedLogin": "用户名/电子邮件地址已被使用",
+    "invalidCode": "验证码无效",
+    "acceptFriend": "无法接受好友请求",
+    "invite": "无法发出邀请",
+    "loadMatchHistory": "加载比赛历史时出错",
+    "loadUserData": "加载用户数据时出错",
+    "joinGame": "无法加入游戏",
+    "invalidCharacter": "用户名中含有无效字符",
+    "tournamentCreation": "创建锦标赛时出错",
+    "googleNotAvailable": "Google登录不可用",
+    "googleLoginError": "Google登录错误",
+    "createAccount": "创建账户失败",
+    "getUserData": "获取用户数据失败",
+	"gameHistory": "无法得到游戏记录",
+    "sameGame": "已经在玩游戏",
+    "alreadyIngame": "已经在玩游戏",
+	"userNotFound": "无法找到玩家"
+
+  },
+  "settings": {
+    "2fa": "双因素认证",
+    "2faEnabled": "双因素认证成功启用"
+  },
+  "status": {
+    "online": "在线",
+    "offline": "离线",
+    "away": "离开"
+  },
+  "modal": {
+    "qr": {
+      "title": "您的二维码",
+      "subtitle": "扫描此二维码将您的密钥添加到验证器应用程序"
+    },
+    "google": {
+      "welcome": "欢迎来到 Transcendence！",
+      "chooseUsername": "请为您的账户选择一个用户名",
+      "createAccount": "创建账户",
+      "usernamePlaceholder": "输入您的用户名",
+      "usernameError": "用户名必须至少包含3个字符"
+    },
+    "settings": {
+      "title": "设置",
+      "enable_2fa": "启用双因素认证",
+      "edit_picture": "编辑头像",
+      "change_password": "更改密码"
+    },
+    "password": {
+      "title": "更改密码",
+      "current": "当前密码",
+      "new": "新密码",
+      "confirm": "确认新密码"
+    },
+    "picture": {
+      "title": "更改头像",
+      "upload": "上传新头像",
+      "current": "当前头像"
+    },
+    "twofa": {
+      "title": "双因素认证",
+      "description": "输入验证器应用程序中的6位数代码",
+      "verify": "验证代码"
+    }
+  },
+  "matches": {
+    "title": "比赛历史",
+    "recent": "最近比赛",
+    "win": "胜利",
+    "loss": "失败",
+    "vs": "对战",
+    "date": "日期",
+    "result": "结果",
+    "view_all": "查看全部",
+    "full_history": "完整比赛历史将在此处打开",
+    "no_matches": "尚未进行任何比赛",
+    "loading": "正在加载比赛...",
+    "no_recent": "没有最近的比赛",
+    "summary": "摘要",
+    "wins": "胜利",
+    "losses": "失败"
+  },
+  "language": {
+    "french": "法语",
+    "english": "英语",
+    "chinese": "中文"
+  },
+  "chat": {
+    "live": "实时聊天",
+    "welcome": "欢迎来到聊天室！",
+    "hello": "大家好！",
+    "noMessages": "暂无消息",
+    "privatePlaceholder": "输入消息..."
+  },
+  "friends": {
+    "title": "好友",
+    "online": "在线",
+    "offline": "离线",
+    "away": "离开",
+    "remove": "删除好友",
+    "search": "搜索好友...",
+    "loading": "加载好友中...",
+    "noFriends": "没有在线好友",
+    "errors": {
+      "usernameRequired": "用户名必填",
+      "userNotFound": "用户未找到"
+    }
+  },
+  "stats": {
+    "title": "统计",
+    "wins": "胜利",
+    "losses": "失败",
+    "winRate": "胜率",
+    "rank": "排名",
+    "winTournament": "比赛赢数",
+    "gamesPlayed": "游戏玩数",
+    "score": "分数"
+  },
+  "game": {
+    "launcher": "游戏启动器",
+    "find_match": "寻找比赛",
+    "vs_ai": "对战AI",
+    "local_1v1": "本地1v1",
+    "tournament": "锦标赛"
+  },
+  "placeholder": {
+    "username": "用户名",
+    "password": "密码",
+    "email": "电子邮件地址",
+    "confirmPassword": "确认密码",
+    "profilePictureUrl": "头像URL"
+  },
+  "register": {
+    "title": "注册",
+    "alreadyAccount": "已有账户？登录"
+  },
+  "tournament": {
+    "create_title": "创建锦标赛",
+    "select_players": "选择玩家人数",
+    "4_players": "4名玩家",
+    "8_players": "8名玩家",
+    "enter_nicknames": "输入玩家昵称",
+    "player": "玩家",
+    "confirm": "确认锦标赛",
+    "back": "< 返回",
+    "select_participants": "选择参与者人数",
+    "all_nicknames_required": "必须填写所有昵称",
+    "created_successfully": "锦标赛创建成功！",
+    "duplicate_nicknames": "昵称必须唯一"
+  }
+}

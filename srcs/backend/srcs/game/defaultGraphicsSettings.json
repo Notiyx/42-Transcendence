@@ -1,0 +1,14 @@
+{
+	"terrain": "white",
+	"terrainHighlight": "white",
+	"ball": "orange",
+	"player1": "green",
+	"player2": "red",
+	"theme": "goodVSevil",
+	"dev": {
+		"glow": 0.2,
+		"highlight": 0.8,
+		"scoreSize": 600,
+		"terrainLightSize": 70
+	}
+}
